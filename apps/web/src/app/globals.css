@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-*: initial;
+
+  --color-background: var(--sc-background);
+  --color-foreground: var(--sc-foreground);
+  --color-primary: var(--sc-primary);
+  --color-primary-hover: var(--sc-primary-hover);
+  --color-secondary: var(--sc-secondary);
+  --color-accent: var(--sc-accent);
+  --color-card: var(--sc-card);
+  --color-card-hover: var(--sc-card-hover);
+  --color-muted: var(--sc-muted);
+  --color-border: var(--sc-border);
+  --color-success: var(--sc-success);
+  --color-warning: var(--sc-warning);
+  --color-danger: var(--sc-danger);
+  --color-danger-text: var(--sc-danger-text);
+  --color-input: var(--sc-input);
+  --color-input-border: var(--sc-input-border);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  *,
+  ::before,
+  ::after {
+    @apply border-border;
+  }
+}

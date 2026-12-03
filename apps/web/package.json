@@ -1,0 +1,43 @@
+{
+  "name": "@sc/web",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "flags:copy": "node scripts/copy-flags.mjs",
+    "predev": "npm run flags:copy",
+    "dev": "next dev --port 3000",
+    "prebuild": "npm run flags:copy",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "e2e": "playwright test",
+    "e2e:report": "playwright show-report"
+  },
+  "dependencies": {
+    "country-flag-icons": "^1.6.20",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "socket.io-client": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}

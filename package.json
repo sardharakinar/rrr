@@ -1,0 +1,13 @@
+{
+  "name": "stranger-chat",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd apps/server && npm install && cd ../web && npm install",
+    "build": "npm --prefix apps/server run build && npm --prefix apps/web run build",
+    "typecheck": "npm --prefix apps/server run typecheck && npm --prefix apps/web run typecheck",
+    "lint": "npm --prefix apps/web run lint",
+    "test": "npm --prefix apps/server test",
+    "e2e": "npm --prefix apps/web run e2e"
+  }
+}
